@@ -1,0 +1,189 @@
+# 🏋️ IronFit Gym Management API
+
+A robust and scalable backend API built using **FastAPI** to manage gym operations including plans, memberships, and class bookings. This project demonstrates RESTful API design, data validation, and business logic implementation.
+
+---
+
+## 📌 Project Overview
+
+The **IronFit Gym Management System** provides a complete backend solution for handling:
+
+* Gym subscription plans
+* Member enrollments
+* Discount calculations
+* Class booking system
+* Filtering, searching, sorting, and pagination
+
+This API is designed following clean coding practices and modular structure, making it easy to extend and maintain.
+
+---
+
+## 🚀 Key Features
+
+### 🏋️ Plan Management
+
+* Create, update, and delete plans
+* View all plans with price range
+* Plan summary analytics
+* Filter plans by price, duration, and features
+* Search plans by keyword
+* Sort and paginate plans
+* Combined browsing (filter + sort + pagination)
+
+---
+
+### 👤 Membership Management
+
+* Enroll members into plans
+* Automatic fee calculation with:
+
+  * Duration-based discounts
+  * Referral discounts
+  * EMI processing charges
+* View all memberships
+* Search, sort, and paginate memberships
+* Freeze and reactivate memberships
+
+---
+
+### 🧘 Class Booking System
+
+* Book classes for active members
+* Validate membership eligibility
+* Cancel bookings
+* View all class bookings
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose                   |
+| ---------- | ------------------------- |
+| Python     | Core programming language |
+| FastAPI    | API framework             |
+| Pydantic   | Data validation           |
+| Uvicorn    | ASGI server               |
+
+---
+
+## 📂 Project Structure
+
+```id="6h3p2r"
+project/
+│── main.py
+│── requirements.txt
+│── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+
+```bash id="4yjsau"
+git clone <your-repo-link>
+cd project
+```
+
+### 2️⃣ Install dependencies
+
+```bash id="fsojkr"
+pip install -r requirements.txt
+```
+
+### 3️⃣ Run the application
+
+```bash id="l9xum6"
+uvicorn main:app --reload
+```
+
+---
+
+## 🌐 API Documentation
+
+Once the server is running, access:
+
+* Swagger UI:
+
+  ```
+  http://127.0.0.1:8000/docs
+  ```
+
+* ReDoc:
+
+  ```
+  http://127.0.0.1:8000/redoc
+  ```
+
+---
+
+## 📊 Core Functionalities
+
+### 🔹 Plans
+
+* Retrieve all plans
+* Get plan by ID
+* Advanced filtering and searching
+* Sorting and pagination
+* Summary insights
+
+---
+
+### 🔹 Memberships
+
+* Create new membership
+* Calculate total fee with discount breakdown
+* Manage membership status (Active / Frozen)
+* Search, sort, and paginate records
+
+---
+
+### 🔹 Classes
+
+* Book classes based on plan eligibility
+* Cancel bookings
+* View booking history
+
+---
+
+## 💰 Pricing & Discount Logic
+
+* **≥ 6 months** → 10% discount
+* **≥ 12 months** → 20% discount
+* **Referral Code Applied** → Additional 5% discount
+* **EMI Payment Mode** → ₹200 processing fee
+
+All calculations are handled dynamically and included in the response.
+
+---
+
+## ⚠️ Important Notes
+
+* This project uses **in-memory storage** (data resets on server restart)
+* Ensure a membership exists before booking a class
+* Only plans with `includes_classes = true` allow class booking
+* API responses follow structured JSON format for consistency
+
+---
+
+## 🔮 Future Enhancements
+
+* Integration with database (SQLite / PostgreSQL)
+* Authentication & authorization (JWT)
+* Role-based access (Admin / Member)
+* Class scheduling with capacity limits
+* Payment gateway integration
+
+---
+
+## 👩‍💻 Author
+
+**IronFit Gym API Project**
+Developed as part of academic learning and backend practice using FastAPI.
+
+---
+
+## 📜 License
+
+This project is for educational purposes only.
